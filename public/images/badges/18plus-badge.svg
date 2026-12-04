@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="18+ Responsible Play Only">
+  <defs>
+    <linearGradient id="ring18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9a2e"/>
+      <stop offset="100%" stop-color="#f7630c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#111827" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="32" cy="32" r="22" fill="#080c14" stroke="url(#ring18)" stroke-width="3"/>
+  <text x="32" y="38.5" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', sans-serif" font-weight="900" font-size="19" fill="#f9fafb">18+</text>
+</svg>

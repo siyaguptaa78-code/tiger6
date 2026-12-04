@@ -31,12 +31,12 @@
   position: relative;
   width: 100%;
   height: 0;
-  padding-bottom: 33.22%; /* Aspect ratio of 1520x505 = 33.22% */
+  padding-bottom: 48%; /* Spacious dark hero aspect ratio for 1520x848 banners */
 }
 
 @media (max-width: 768px) {
   .sliderList {
-    padding-bottom: 45%; /* Slightly taller aspect ratio for mobile viewport visibility */
+    padding-bottom: 56.25%; /* Full 16:9 aspect ratio for mobile viewport visibility */
   }
 }
 

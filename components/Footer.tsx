@@ -34,10 +34,10 @@ export default function Footer() {
           <div className={styles.footerCol}>
             <div className={styles.logoWrapper}>
               <Image 
-                src="https://tiger365com.com/wp-content/uploads/2025/04/logo-text-768x134.png"
+                src="/images/tiger365-logo.svg"
                 alt="Tiger 365 Logo"
-                width={200}
-                height={35}
+                width={210}
+                height={37}
                 className={styles.logoImg}
               />
               <h2 className={styles.brandTitle}>Tiger 365</h2>
@@ -48,37 +48,37 @@ export default function Footer() {
             <div className={styles.badgeGallery}>
               <a href={SITE_CONFIG.whatsappLink} target="_blank" rel="noopener noreferrer" className={styles.badgeLink}>
                 <Image 
-                  src="https://tiger365com.com/wp-content/uploads/2025/06/gt-qpz47edu3jil5ghx24o7blfh29astwgtmnz9itkgsi.png"
-                  alt="gt - tiger365com"
-                  width={45}
-                  height={45}
+                  src="/images/badges/gt-badge.svg"
+                  alt="Gambling Therapy Safe Play - Tiger365"
+                  width={48}
+                  height={48}
                   className={styles.badgeImg}
                 />
               </a>
               <a href={SITE_CONFIG.whatsappLink} target="_blank" rel="noopener noreferrer" className={styles.badgeLink}>
                 <Image 
-                  src="https://tiger365com.com/wp-content/uploads/2025/06/antillephone-qpz46hhhgc9jv3tpe8g9ebqc9rsychu7u559q4x8ua.png"
-                  alt="antillephone - tiger365com"
-                  width={45}
-                  height={45}
+                  src="/images/badges/license-badge.svg"
+                  alt="Verified Fair Play - Tiger365"
+                  width={48}
+                  height={48}
                   className={styles.badgeImg}
                 />
               </a>
               <a href={SITE_CONFIG.whatsappLink} target="_blank" rel="noopener noreferrer" className={styles.badgeLink}>
                 <Image 
-                  src="https://tiger365com.com/wp-content/uploads/2025/06/18plus-qpz45r604z9iu0vxnx2pgidfmzeocyxqeivoae09oi.png"
-                  alt="18plus - tiger365com"
-                  width={45}
-                  height={45}
+                  src="/images/badges/18plus-badge.svg"
+                  alt="18+ Responsible Play - Tiger365"
+                  width={48}
+                  height={48}
                   className={styles.badgeImg}
                 />
               </a>
               <a href={SITE_CONFIG.whatsappLink} target="_blank" rel="noopener noreferrer" className={styles.badgeLink}>
                 <Image 
-                  src="https://tiger365com.com/wp-content/uploads/2025/06/gamecare-qpz470a990zabb2ecgkss6zk5h8amfwukq6zbo5ddu.png"
-                  alt="gamecare - tiger365com"
-                  width={45}
-                  height={45}
+                  src="/images/badges/gamcare-badge.svg"
+                  alt="GamCare Responsible Gaming - Tiger365"
+                  width={48}
+                  height={48}
                   className={styles.badgeImg}
                 />
               </a>

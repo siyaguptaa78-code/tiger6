@@ -9,62 +9,62 @@ const GAMES_LIST = [
   {
     name: "32 Cards Game",
     alt: "32 cards game - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/32_cards.webp",
+    src: "/images/games/32-cards.webp",
   },
   {
     name: "Football",
     alt: "Football - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/football.webp",
+    src: "/images/games/football.webp",
   },
   {
     name: "Lucky 7",
     alt: "lucky 7 - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/lucky_7.webp",
+    src: "/images/games/lucky-7.webp",
   },
   {
     name: "Teenpatti",
     alt: "teenpatti - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/teenpatti.webp",
+    src: "/images/games/teenpatti.webp",
   },
   {
     name: "Amar Akbar Anthony",
-    alt: "Amar Akbar Anthhony game - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/aaa.webp",
+    alt: "Amar Akbar Anthony game - tiger365",
+    src: "/images/games/amar-akbar-anthony.webp",
   },
   {
     name: "Roulette",
     alt: "Roulette - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/casino.webp",
+    src: "/images/games/roulette.webp",
   },
   {
     name: "Bollywood Casino",
     alt: "Bollywood Casino - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/bc.webp",
+    src: "/images/games/bollywood-casino.webp",
   },
   {
     name: "Indian Casino",
     alt: "indian casino - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/indian_casino.webp",
+    src: "/images/games/indian-casino.webp",
   },
   {
     name: "Baccarat",
     alt: "Baccarat - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/bac.webp",
+    src: "/images/games/baccarat.webp",
   },
   {
     name: "Cricket",
     alt: "Cricket - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/cricket.webp",
+    src: "/images/games/cricket.webp",
   },
   {
     name: "7 Up Down",
     alt: "7 Up Down - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/l7.webp",
+    src: "/images/games/7-up-down.svg",
   },
   {
     name: "Tennis",
     alt: "tennis - tiger365",
-    src: "https://tiger365com.com/wp-content/uploads/2025/04/tennis.webp",
+    src: "/images/games/tennis.svg",
   },
 ];
 

@@ -32,10 +32,10 @@ export default function Navbar() {
         <Link href="/" className={styles.logo}>
           <div className={styles.logoWrapper}>
             <Image
-              src="https://tiger365com.com/wp-content/uploads/2025/04/logo-text-768x134.png"
+              src="/images/tiger365-logo.svg"
               alt="Tiger365 Logo"
-              width={180}
-              height={31}
+              width={185}
+              height={33}
               priority
               className={styles.logoImg}
             />

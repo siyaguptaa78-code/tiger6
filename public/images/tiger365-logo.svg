@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64" role="img" aria-label="Tiger365 Official Logo">
+  <defs>
+    <linearGradient id="tigerOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9a2e"/>
+      <stop offset="50%" stop-color="#f7630c"/>
+      <stop offset="100%" stop-color="#d94800"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f7630c"/>
+    </linearGradient>
+    <linearGradient id="darkShield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a2234"/>
+      <stop offset="100%" stop-color="#0b0f19"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Shield -->
+  <g transform="translate(4, 4)">
+    <polygon points="28,2 52,11 49,38 28,54 7,38 4,11" fill="url(#darkShield)" stroke="url(#tigerOrange)" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Stylized Geometric Tiger Face -->
+    <!-- Ears -->
+    <polygon points="12,16 18,10 21,18" fill="url(#tigerOrange)"/>
+    <polygon points="44,16 38,10 35,18" fill="url(#tigerOrange)"/>
+    <!-- Forehead Crown Stripes -->
+    <polygon points="28,11 31,18 28,21 25,18" fill="url(#tigerOrange)"/>
+    <polygon points="21,14 24,20 20,21" fill="#ff9a2e"/>
+    <polygon points="35,14 32,20 36,21" fill="#ff9a2e"/>
+    <!-- Cheek Armor / Stripes -->
+    <polygon points="10,23 20,24 16,30 12,28" fill="url(#tigerOrange)"/>
+    <polygon points="46,23 36,24 40,30 44,28" fill="url(#tigerOrange)"/>
+    <polygon points="13,32 21,31 19,36 15,36" fill="#ff9a2e"/>
+    <polygon points="43,32 35,31 37,36 41,36" fill="#ff9a2e"/>
+    <!-- Fierce Glowing Eyes -->
+    <polygon points="17,25 24,27 21,29" fill="#fbbf24"/>
+    <polygon points="39,25 32,27 35,29" fill="#fbbf24"/>
+    <!-- Nose & Muzzle -->
+    <polygon points="24,33 32,33 28,38" fill="url(#tigerOrange)"/>
+    <polygon points="21,39 28,43 35,39 28,47" fill="#f9fafb" opacity="0.92"/>
+  </g>
+
+  <!-- Wordmark: TIGER 365 -->
+  <g transform="translate(74, 44)">
+    <text x="0" y="0" font-family="'Arial Black', 'Impact', 'Segoe UI', sans-serif" font-weight="900" font-size="38" letter-spacing="1.5" fill="#f9fafb">TIGER</text>
+    <text x="142" y="0" font-family="'Arial Black', 'Impact', 'Segoe UI', sans-serif" font-weight="900" font-size="38" letter-spacing="1" fill="url(#tigerOrange)">365</text>
+  </g>
+
+  <!-- Accent Underline Bar -->
+  <rect x="75" y="51" width="136" height="3" rx="1.5" fill="url(#goldAccent)"/>
+  <text x="219" y="55" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="2.4" fill="#9ca3af">PLAY ID</text>
+</svg>

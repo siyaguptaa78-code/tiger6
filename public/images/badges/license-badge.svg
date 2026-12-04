@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Verified Fair Gaming Seal">
+  <defs>
+    <linearGradient id="licGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f7630c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#111827" stroke="#1f2937" stroke-width="2"/>
+  <path d="M32 10 L48 16 V30 C48 41 41 48 32 52 C23 48 16 41 16 30 V16 Z" fill="#080c14" stroke="url(#licGrad)" stroke-width="2.6" stroke-linejoin="round"/>
+  <polyline points="24,31 30,37 41,24" fill="none" stroke="#f7630c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

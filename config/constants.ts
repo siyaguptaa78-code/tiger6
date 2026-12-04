@@ -33,32 +33,32 @@ export const SITE_CONFIG = {
   // IMAGES CONFIGURATION
   // ==========================================
   images: {
-    heroBanner: "https://tiger365com.com/wp-content/uploads/2025/04/banner1.webp",
-    registrationBanner: "https://tiger365com.com/wp-content/uploads/2025/04/casino.webp",
+    heroBanner: "/images/banners/hero-tiger365.webp",
+    registrationBanner: "/images/games/roulette.webp",
     banners: {
       banner1: {
-        src: "https://tiger365com.com/wp-content/uploads/2025/04/banner0.webp",
-        alt: "Cricket - tiger365",
+        src: "/images/banners/hero-cricket.webp",
+        alt: "Tiger365 Live Cricket Exchange",
         width: 1520,
-        height: 505
+        height: 848
       },
       banner2: {
-        src: "https://tiger365com.com/wp-content/uploads/2025/04/banner1.webp",
-        alt: "Tiger365",
+        src: "/images/banners/hero-tiger365.webp",
+        alt: "Tiger365 Official Sports & Live Games",
         width: 1520,
-        height: 505
+        height: 848
       },
       banner3: {
-        src: "https://tiger365com.com/wp-content/uploads/2025/04/banner2.webp",
-        alt: "Casino - tiger365",
+        src: "/images/banners/hero-casino.webp",
+        alt: "Tiger365 VIP Live Casino Tables",
         width: 1520,
-        height: 491
+        height: 848
       },
       banner4: {
-        src: "https://tiger365com.com/wp-content/uploads/2025/04/banner3.webp",
-        alt: "Football - tiger365",
+        src: "/images/banners/hero-football.webp",
+        alt: "Tiger365 Live Football Markets",
         width: 1520,
-        height: 499
+        height: 848
       }
     }
   },
