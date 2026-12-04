@@ -32,7 +32,36 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
-                {/* Blog Card 2 (Latest) */}
+                {/* Blog Card 3 (Latest) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image
+                      src="/banners/tiger365playid-com-26-nov-2026.webp"
+                      alt="Cybersecurity analyst reviewing a critical alert on a computer monitor"
+                      fill
+                      className={styles.cardImage}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      priority
+                    />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>Editorial Article</span>
+                    <h2 className={styles.cardTitle}>
+                      CERT-In Flags Payment Workflow Abuse and AI-Assisted Cyberattacks: What Organisations Should Know
+                    </h2>
+                    <p className={styles.cardExcerpt}>
+                      A 20 November CERT-In advisory warned of attacks abusing business payment and disbursement workflows, alongside AI-assisted cyber threats.
+                    </p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: November 26, 2026</span>
+                      <Link href="/cert-in-advisory-payment-workflow-abuse-ai-cyberattacks-november-2026" className={styles.readMoreBtn}>
+                        Show More →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card 2 */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
                     <Image

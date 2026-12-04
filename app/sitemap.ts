@@ -17,6 +17,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/cert-in-advisory-payment-workflow-abuse-ai-cyberattacks-november-2026`,
+      lastModified: new Date('2026-11-26'),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/india-football-team-squad-brazil-uruguay-panama-friendlies-2026`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
