@@ -32,7 +32,65 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
-                {/* Blog Card 3 (Latest) */}
+                {/* Blog Card 5 (Latest - 5 Dec 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image
+                      src="/banners/tiger365playid-com-05-dec-2026.webp"
+                      alt="File photograph of cyber police officers during a separate cybercrime operation"
+                      fill
+                      className={styles.cardImage}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      priority
+                    />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>Cyber Fraud Case Study</span>
+                    <h2 className={styles.cardTitle}>
+                      A ₹10 Hotel Booking Fee Became a ₹1.58 Lakh Loss: The Fake Customer-Care Trap
+                    </h2>
+                    <p className={styles.cardExcerpt}>
+                      A Delhi Police case explains how a fake hotel contact number and a ₹10 booking request allegedly led to a ₹1.58 lakh card fraud. Learn how to verify numbers safely.
+                    </p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 5, 2026</span>
+                      <Link href="/fake-hotel-booking-number-10-rupee-scam-delhi-police" className={styles.readMoreBtn}>
+                        Show More →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card 4 (29 Nov 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image
+                      src="/banners/tiger365playid-com-29-nov-2026.webp"
+                      alt="Indian professional reviewing digital compliance information on a laptop"
+                      fill
+                      className={styles.cardImage}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      priority
+                    />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>Daily Editorial</span>
+                    <h2 className={styles.cardTitle}>
+                      India&apos;s Online Gaming Law: What the 2026 Rules Mean for Digital Information Websites
+                    </h2>
+                    <p className={styles.cardExcerpt}>
+                      India&apos;s online gaming law prohibits online money games and related advertising and facilitation. Here&apos;s a concise guide to the framework for digital publishers.
+                    </p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: November 29, 2026</span>
+                      <Link href="/india-online-gaming-law-2026-digital-information-websites" className={styles.readMoreBtn}>
+                        Show More →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card 3 */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
                     <Image

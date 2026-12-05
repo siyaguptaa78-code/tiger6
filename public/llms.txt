@@ -1,0 +1,8 @@
+# Tiger365 (https://tiger365playid.com)
+
+> Informational sports guide and editorial awareness portal for Indian readers covering cricket tournaments, international football, regulatory explainers, and cybersecurity awareness.
+
+## Key Pages
+- [Home](https://tiger365playid.com/): Platform overview and sports guides.
+- [Editorial & Sports Blogs](https://tiger365playid.com/blogs): Dated editorial journalism, cyber-safety case studies, and cricket & football coverage.
+- [Sitemap](https://tiger365playid.com/sitemap.xml): Full XML sitemap.

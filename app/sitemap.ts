@@ -12,8 +12,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-05'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/fake-hotel-booking-number-10-rupee-scam-delhi-police`,
+      lastModified: new Date('2026-12-05'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/india-online-gaming-law-2026-digital-information-websites`,
+      lastModified: new Date('2026-11-29'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
