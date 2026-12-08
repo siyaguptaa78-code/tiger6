@@ -12,8 +12,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-05'),
+      lastModified: new Date('2026-12-07'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/india-u19-women-england-5-0-sweep-uma-kashvi-surat-2026`,
+      lastModified: new Date('2026-12-07'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/india-u19-women-england-5-0-t20-series-sweep-2026`,
+      lastModified: new Date('2026-12-06'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/gagan-narang-ioa-president-rp-singh-hockey-india-2026`,
+      lastModified: new Date('2026-12-06'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {

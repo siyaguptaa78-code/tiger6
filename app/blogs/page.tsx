@@ -32,6 +32,93 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (7 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image
+                      src="/banners/tiger365playid-com-07-dec-2026.webp"
+                      alt="Young women cricketers in blue celebrating together under stadium lights; illustrative image."
+                      fill
+                      className={styles.cardImage}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      priority
+                    />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Women’s Cricket / Youth Cricket"}</span>
+                    <h2 className={styles.cardTitle}>
+                      {"India U-19 Women Sweep England 5–0: Uma Kashvi Leads a Perfect Series Finish"}
+                    </h2>
+                    <p className={styles.cardExcerpt}>
+                      {"India U-19 women beat England by seven wickets in Surat to complete a 5–0 T20 series sweep. Uma Kashvi starred with 3/9."}
+                    </p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 7, 2026</span>
+                      <Link href="/india-u19-women-england-5-0-sweep-uma-kashvi-surat-2026" className={styles.readMoreBtn}>
+                        Show More →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (6 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image
+                      src="/banners/tiger365playid-com-06-dec-2026-b.webp"
+                      alt="Young women cricketers in blue uniforms celebrating together on a cricket field; illustrative image."
+                      fill
+                      className={styles.cardImage}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      priority
+                    />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Women’s Cricket / U-19 Cricket"}</span>
+                    <h2 className={styles.cardTitle}>
+                      {"India U-19 Women Complete 5–0 T20 Sweep Against England"}
+                    </h2>
+                    <p className={styles.cardExcerpt}>
+                      {"India U-19 women beat England by seven wickets in Surat to complete a 5–0 T20 series sweep. Uma Kashvi starred with 3/9."}
+                    </p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 6, 2026</span>
+                      <Link href="/india-u19-women-england-5-0-t20-series-sweep-2026" className={styles.readMoreBtn}>
+                        Show More →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (6 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image
+                      src="/banners/tiger365playid-com-06-dec-2026-a.webp"
+                      alt="Illustrative Indian sports leadership scene with a medal, hockey stick and ball in a stadium."
+                      fill
+                      className={styles.cardImage}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      priority
+                    />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Indian Sports News"}</span>
+                    <h2 className={styles.cardTitle}>
+                      {"Indian Sport Gets New Leadership: Gagan Narang Takes Charge at IOA, RP Singh Leads Hockey India"}
+                    </h2>
+                    <p className={styles.cardExcerpt}>
+                      {"Gagan Narang is the new IOA President and RP Singh will lead Hockey India for 2026–2030. Here are the key facts and what Indian sports fans should watch."}
+                    </p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 6, 2026</span>
+                      <Link href="/gagan-narang-ioa-president-rp-singh-hockey-india-2026" className={styles.readMoreBtn}>
+                        Show More →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card 5 (Latest - 5 Dec 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
