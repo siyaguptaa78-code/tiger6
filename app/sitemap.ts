@@ -12,8 +12,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-13'),
+      lastModified: new Date('2026-12-14'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/matka-search-guide-read-result-archives-verify-updates`,
+      lastModified: new Date('2026-12-14'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {

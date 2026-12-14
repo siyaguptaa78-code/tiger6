@@ -32,6 +32,35 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (14 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image
+                      src="/banners/tiger365playid-com-14-dec-2026.webp"
+                      alt="Reader comparing a dated online result archive with source information on a laptop; illustrative image."
+                      fill
+                      className={styles.cardImage}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      priority
+                    />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Search & Publishing"}</span>
+                    <h2 className={styles.cardTitle}>
+                      {"Searching “Matka” Online? How to Read Result Archives Without Confusing Them With Predictions"}
+                    </h2>
+                    <p className={styles.cardExcerpt}>
+                      {"Searching Matka online? Learn how to distinguish dated result archives from predictions, verify source notes and avoid misleading guaranteed-outcome claims."}
+                    </p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 14, 2026</span>
+                      <Link href="/matka-search-guide-read-result-archives-verify-updates" className={styles.readMoreBtn}>
+                        Show More →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (13 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
