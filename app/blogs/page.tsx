@@ -32,6 +32,35 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (13 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image
+                      src="/banners/tiger365playid-com-13-dec-2026.webp"
+                      alt="Customer scanning a QR code to make a digital payment at a small shop; illustrative image."
+                      fill
+                      className={styles.cardImage}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      priority
+                    />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Digital Payments"}</span>
+                    <h2 className={styles.cardTitle}>
+                      {"RBI’s New Cyber Directions: 4 Things to Know About Digital Payment Security"}
+                    </h2>
+                    <p className={styles.cardExcerpt}>
+                      {"The RBI issued cyber-resilience and digital payment security directions for non-bank payment operators on 5 November 2026. Read the key points and timelines."}
+                    </p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 13, 2026</span>
+                      <Link href="/rbi-digital-payment-security-cyber-resilience-directions-2026" className={styles.readMoreBtn}>
+                        Show More →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (7 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>

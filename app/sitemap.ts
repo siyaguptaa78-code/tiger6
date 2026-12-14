@@ -12,8 +12,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-07'),
+      lastModified: new Date('2026-12-13'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/rbi-digital-payment-security-cyber-resilience-directions-2026`,
+      lastModified: new Date('2026-12-13'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
