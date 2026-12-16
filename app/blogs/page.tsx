@@ -32,6 +32,38 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (15 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-15-dec-2026-b.webp" alt="Cricket fast bowler in a blue training jersey preparing with the ball at a practice ground; illustrative AI-generated sports image." fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"IPL"}</span>
+                    <h2 className={styles.cardTitle}>{"Matheesha Pathirana’s ₹28 Crore IPL Record: Why His Actual Fee Is Capped at ₹18 Crore"}</h2>
+                    <p className={styles.cardExcerpt}>{"Mumbai Indians bought Matheesha Pathirana for a record ₹28 crore at the IPL 2027 auction, but the overseas mini-auction rule caps his fee at ₹18 crore."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 15, 2026</span>
+                      <Link href="/matheesha-pathirana-28-crore-ipl-auction-18-crore-fee-cap" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (15 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-15-dec-2026-a.webp" alt="Two women wrestlers competing in a close grappling exchange on an indoor wrestling mat; illustrative AI-generated image." fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Wrestling"}</span>
+                    <h2 className={styles.cardTitle}>{"Vinesh Phogat’s Comeback Bid Hits a Setback After Defeat to Kajal at Haryana Trials"}</h2>
+                    <p className={styles.cardExcerpt}>{"Vinesh Phogat beat Babli 10-0 but was pinned by Kajal in the 55kg category at Haryana trials, ending her route to the Senior Nationals."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 15, 2026</span>
+                      <Link href="/vinesh-phogat-kajal-haryana-wrestling-trials-december-16-2026" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (14 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>

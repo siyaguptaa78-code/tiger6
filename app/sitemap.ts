@@ -12,8 +12,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-14'),
+      lastModified: new Date('2026-12-15'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/matheesha-pathirana-28-crore-ipl-auction-18-crore-fee-cap`,
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/vinesh-phogat-kajal-haryana-wrestling-trials-december-16-2026`,
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
