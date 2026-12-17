@@ -12,8 +12,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-15'),
+      lastModified: new Date('2026-12-16'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/amdavad-2030-commonwealth-games-five-sports-confirmed`,
+      lastModified: new Date('2026-12-16'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/nyra-sharma-youngest-indian-shooter-national-championship`,
+      lastModified: new Date('2026-12-16'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {

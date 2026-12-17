@@ -32,6 +32,38 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (16 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-16-dec-2026-b.webp" alt="Amdavad 2030 Gets a Major Boost as Five More Sports Join Commonwealth Games Programme" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Multi-sport"}</span>
+                    <h2 className={styles.cardTitle}>{"Amdavad 2030 Gets a Major Boost as Five More Sports Join Commonwealth Games Programme"}</h2>
+                    <p className={styles.cardExcerpt}>{"Archery, badminton, shooting, squash and wrestling join the Amdavad 2030 Commonwealth Games programme, taking confirmed sports to 13."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 16, 2026</span>
+                      <Link href="/amdavad-2030-commonwealth-games-five-sports-confirmed" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (16 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-16-dec-2026-a.webp" alt="At Just 10, Nyra Sharma Reaches India’s National Shooting Championship" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Shooting"}</span>
+                    <h2 className={styles.cardTitle}>{"At Just 10, Nyra Sharma Reaches India’s National Shooting Championship"}</h2>
+                    <p className={styles.cardExcerpt}>{"Delhi’s Nyra Sharma, aged 10 years and six months, becomes the youngest shooter to compete at India’s 69th National Shooting Championship in Pune."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 16, 2026</span>
+                      <Link href="/nyra-sharma-youngest-indian-shooter-national-championship" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (15 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
