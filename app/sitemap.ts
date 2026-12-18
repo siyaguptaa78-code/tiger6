@@ -12,8 +12,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-16'),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/khelo-india-youth-games-2026-day-6-medal-table-haryana-boxing`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/india-women-south-africa-1st-odi-harmanpreet-110-2026`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {

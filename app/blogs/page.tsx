@@ -32,6 +32,38 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (17 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-17-dec-2026-b.webp" alt="Illustrative sports editorial photograph for INDIAN SPORTS • KHELO INDIA YOUTH GAMES SOURCE & EDITORIAL NOTE News On AIR – Maharashtra leads Khelo India Youth Games medal tally Medal figures reflect reporting published on 17 December 2026. Standings are live and may change as later events finish." fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Indian Sports"}</span>
+                    <h2 className={styles.cardTitle}>{"Khelo India Youth Games 2026: Maharashtra Leads Medal Race as Haryana’s Boxers Make a Big Push"}</h2>
+                    <p className={styles.cardExcerpt}>{"Maharashtra led the Khelo India Youth Games medal table after Day 6, while Haryana won 11 boxing golds and Telangana claimed women's basketball gold."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 17, 2026</span>
+                      <Link href="/khelo-india-youth-games-2026-day-6-medal-table-haryana-boxing" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (17 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-17-dec-2026-a.webp" alt="Illustrative sports editorial photograph for WOMEN’S CRICKET SOURCE & EDITORIAL NOTE PTI via The Week – India defeat South Africa by 80 runs Figures are from the completed first ODI on 16 December 2026. The second ODI is scheduled for 19 December; verify the official fixture before updating." fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Women’s Cricket"}</span>
+                    <h2 className={styles.cardTitle}>{"WOMEN’S CRICKET Harmanpreet Kaur’s 110 Leads India to 80-Run Win in Women’s ODI Series Opener"}</h2>
+                    <p className={styles.cardExcerpt}>{"Harmanpreet Kaur scored 110 as India beat South Africa by 80 runs in the first women's ODI at Paarl, taking a 1-0 series lead."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 17, 2026</span>
+                      <Link href="/india-women-south-africa-1st-odi-harmanpreet-110-2026" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (16 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
