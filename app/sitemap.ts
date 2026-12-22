@@ -12,8 +12,44 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-17'),
+      lastModified: new Date('2026-12-21'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/nikhat-zareen-54kg-national-boxing-gold`,
+      lastModified: new Date('2026-12-21'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/india-14-medals-asian-youth-archery-championships`,
+      lastModified: new Date('2026-12-21'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/athul-tm-khelo-india-youth-games-100m-gold`,
+      lastModified: new Date('2026-12-19'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/guntas-kaur-sandhu-double-title-indian-golf-championship`,
+      lastModified: new Date('2026-12-19'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/india-junior-pickleball-nationals-ahmedabad-2026`,
+      lastModified: new Date('2026-12-18'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/sgfi-u19-school-football-kerala-exit-2026`,
+      lastModified: new Date('2026-12-18'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {

@@ -32,6 +32,102 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (21 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-21-1.webp" alt="Nikhat Zareen’s 54kg Gold Marks a Powerful Return to India’s Boxing Team" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News Feature"}</span>
+                    <h2 className={styles.cardTitle}>{"Nikhat Zareen’s 54kg Gold Marks a Powerful Return to India’s Boxing Team"}</h2>
+                    <p className={styles.cardExcerpt}>{"Nikhat Zareen beats Preeti Pawar 3-2 in the national final after moving up to 54kg, earning a World Championships place and restarting her campaign in a new weight class."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 21, 2026</span>
+                      <Link href="/nikhat-zareen-54kg-national-boxing-gold" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (21 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-21-2.webp" alt="India’s Young Archers Make a Big Statement with 14 Medals in Sharjah" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News Feature"}</span>
+                    <h2 className={styles.cardTitle}>{"India’s Young Archers Make a Big Statement with 14 Medals in Sharjah"}</h2>
+                    <p className={styles.cardExcerpt}>{"Nishtha Gupta and Devansh Singh lead India's medal rush in Sharjah as the young archers collect 14 medals, including eight gold, at the Asian Youth Championships."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 21, 2026</span>
+                      <Link href="/india-14-medals-asian-youth-archery-championships" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (19 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-19-3.webp" alt="From a Fisherman’s Family to Khelo India Gold: Athul TM’s 10.74-Second Story" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"From a Fisherman’s Family to Khelo India Gold: Athul TM’s 10.74-Second Story"}</h2>
+                    <p className={styles.cardExcerpt}>{"Kerala’s 17-year-old Athul TM won the Khelo India Youth Games 100m gold in 10.74 seconds, with support from the Sanju Samson Foundation. SOURCE • Rediff Sports Editorial note: Written as a short news explainer based on the linked reporting. Check for updates before publication."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 19, 2026</span>
+                      <Link href="/athul-tm-khelo-india-youth-games-100m-gold" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (19 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-19-4.webp" alt="Punjab’s Guntas Kaur Sandhu Wins Two Golf Titles in One Championship" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Punjab’s Guntas Kaur Sandhu Wins Two Golf Titles in One Championship"}</h2>
+                    <p className={styles.cardExcerpt}>{"Punjab golfer Guntas Kaur Sandhu won the Ladies and Category A titles at the Indian Golf Union All-India Ladies and Junior Girls’ Golf Championship in Kolar. SOURCE • IANS Editorial note: Written as a short news explainer based on the linked reporting. Check for updates before publication."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 19, 2026</span>
+                      <Link href="/guntas-kaur-sandhu-double-title-indian-golf-championship" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (18 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-18-5.webp" alt="Representatives at the Indian Pickleball Association Junior Nationals event in Ahmedabad." fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"New-Generation Sport"}</span>
+                    <h2 className={styles.cardTitle}>{"Pickleball Is Finding Its Next Generation in India — 556 Entries Tell the Story"}</h2>
+                    <p className={styles.cardExcerpt}>{"Ahmedabad’s IPA Junior Nationals drew 556 entries across U-12 to U-18 categories, highlighting the growing reach of competitive pickleball in India."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 18, 2026</span>
+                      <Link href="/india-junior-pickleball-nationals-ahmedabad-2026" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (18 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-18-6.webp" alt="Young footballers compete during a school-level football match at the SGFI championship." fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Youth Football"}</span>
+                    <h2 className={styles.cardTitle}>{"Kerala’s Shock Exit Makes the SGFI School Football Knockouts Wide Open"}</h2>
+                    <p className={styles.cardExcerpt}>{"Jharkhand stunned defending champions Keralam at the 70th SGFI U-19 National School Football Championship as eight teams advanced to the quarter-finals."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 18, 2026</span>
+                      <Link href="/sgfi-u19-school-football-kerala-exit-2026" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (17 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
