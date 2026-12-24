@@ -12,8 +12,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-21'),
+      lastModified: new Date('2026-12-23'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/vanshika-chaudhary-national-shooting-gold-la-2028`,
+      lastModified: new Date('2026-12-23'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/sujeet-kalkal-fourth-national-wrestling-title`,
+      lastModified: new Date('2026-12-23'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/tanvi-patri-senior-national-badminton-quarterfinals`,
+      lastModified: new Date('2026-12-22'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/india-u17-womens-asian-cup-2027-group-a-draw`,
+      lastModified: new Date('2026-12-22'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {

@@ -32,6 +32,70 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (23 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-23-1.webp" alt="Editorial illustration of an Indian female pistol shooter aiming at targets in an indoor shooting range" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Vanshika Chaudhary’s National Shooting Gold Carries a Bigger Goal: Olympic Qualification"}</h2>
+                    <p className={styles.cardExcerpt}>{"Vanshika Chaudhary and Himanshu won 10m air pistol mixed-team gold at the 69th National Shooting Championship as the 21-year-old targets the 2028 Olympics."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 23, 2026</span>
+                      <Link href="/vanshika-chaudhary-national-shooting-gold-la-2028" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (23 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-23-2.webp" alt="Editorial illustration of an Indian freestyle wrestler celebrating on an indoor wrestling mat" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Sujeet Kalkal Turns World Championship Heartbreak into a Fourth National Wrestling Title"}</h2>
+                    <p className={styles.cardExcerpt}>{"Sujeet Kalkal bounced back from a World Championships quarter-final loss to win his fourth national wrestling title in the 65kg freestyle category in Varanasi."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 23, 2026</span>
+                      <Link href="/sujeet-kalkal-fourth-national-wrestling-title" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (22 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-22-3.webp" alt="Illustrated badminton court representing the Senior National Badminton Championships in Bhubaneswar" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Tanvi Patri’s Senior Nationals Breakthrough: The Young Shuttler Takes Down the Defending Champion"}</h2>
+                    <p className={styles.cardExcerpt}>{"Tanvi Patri defeated defending champion Surya Charishma Tamiri 15-10, 15-11 to reach the women’s singles quarter-finals at the Senior National Badminton Championships."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 22, 2026</span>
+                      <Link href="/tanvi-patri-senior-national-badminton-quarterfinals" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (22 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-22-4.webp" alt="Young women footballers taking part in a training drill on a grass pitch" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"India U17 Women Drawn in a Tough Group: What the China 2027 Asian Cup Means for the Young Tigresses"}</h2>
+                    <p className={styles.cardExcerpt}>{"India face China, Korea Republic and Chinese Taipei in Group A of the AFC U17 Women’s Asian Cup 2027. Check dates, fixtures and World Cup qualification route."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 22, 2026</span>
+                      <Link href="/india-u17-womens-asian-cup-2027-group-a-draw" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (21 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
