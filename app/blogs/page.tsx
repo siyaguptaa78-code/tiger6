@@ -32,6 +32,38 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (26 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-26-1.webp" alt="Ashish Tani Purti playing hockey for India in an under-18 international match" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Ashish Tani Purti: From a Bamboo Stick to India’s U-18 Hockey Top Scorer"}</h2>
+                    <p className={styles.cardExcerpt}>{"Meet Ashish Tani Purti, the 16-year-old from Jharkhand who scored 13 goals at the 2026 U-18 Asia Cup after beginning his hockey journey with a bamboo stick."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 26, 2026</span>
+                      <Link href="/ashish-tani-purti-bamboo-stick-u18-hockey-asia-cup" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (26 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-26-2.webp" alt="Lodenga Ramu competing in an athletics sprint race at a track meet" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Lodenga Ramu: From a One-Room Home to Two Gold Medals at Khelo India"}</h2>
+                    <p className={styles.cardExcerpt}>{"Telangana sprinter Lodenga Ramu won two gold medals and a relay silver at Khelo India Youth Games 2026, setting meet records in the 200m and 400m."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 26, 2026</span>
+                      <Link href="/lodenga-ramu-two-gold-medals-khelo-india-youth-games-2026" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (23 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>

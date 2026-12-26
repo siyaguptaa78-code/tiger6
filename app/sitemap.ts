@@ -12,8 +12,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-23'),
+      lastModified: new Date('2026-12-26'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/ashish-tani-purti-bamboo-stick-u18-hockey-asia-cup`,
+      lastModified: new Date('2026-12-26'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/lodenga-ramu-two-gold-medals-khelo-india-youth-games-2026`,
+      lastModified: new Date('2026-12-26'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
