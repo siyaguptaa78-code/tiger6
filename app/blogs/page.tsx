@@ -32,6 +32,38 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (27 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-27-1.webp" alt="Editorial illustration of a woman wrestling referee monitoring a match beside the mat" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Kirtisna Arya Makes History as First Indian Woman to Clear United World Wrestling’s Category I Referee Exam"}</h2>
+                    <p className={styles.cardExcerpt}>{"Kirtisna Arya is the first Indian woman to clear United World Wrestling’s Category I referee exam, following her historic Asian Games officiating role."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 27, 2026</span>
+                      <Link href="/kirtisna-arya-first-indian-woman-uww-category-i-referee" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (27 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-27-2.webp" alt="Editorial illustration of a cue-sport player lining up a shot on a green billiards table" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Sourav Kothari Completes a Rare Billiards Grand Slam: National, Asian and World Titles in One Year"}</h2>
+                    <p className={styles.cardExcerpt}>{"Sourav Kothari beat Min Sithu Tun 4–2 in Bangkok to win the Asian billiards title and complete the National, Asian and World treble in 2026."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 27, 2026</span>
+                      <Link href="/sourav-kothari-asian-billiards-title-grand-slam-2026" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (26 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
