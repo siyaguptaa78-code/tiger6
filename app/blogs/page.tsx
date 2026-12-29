@@ -32,6 +32,38 @@ export default function BlogsPage() {
               </p>
 
               <div className={styles.blogsGrid}>
+                {/* Blog Card (28 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-28-1.webp" alt="Sourav Kothari playing a competitive billiards shot at a green baize table" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Sourav Kothari Completes Rare Billiards Grand Slam with Asian Championship Win"}</h2>
+                    <p className={styles.cardExcerpt}>{"Sourav Kothari defeated Min Sithu Tun 4–2 in Bangkok to win the 2026 Asian Billiards Championship and complete a rare National, Asian and World title sweep."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 28, 2026</span>
+                      <Link href="/sourav-kothari-asian-billiards-grand-slam-2026" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (28 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-28-2.webp" alt="Indian grandmaster V. Pranav at a chess tournament, concentrating over the board" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"V. Pranav Wins World Rapid Chess Crown, Creates a New Milestone for Indian Chess"}</h2>
+                    <p className={styles.cardExcerpt}>{"Indian grandmaster V. Pranav wins the 2026 World Rapid Chess Championship in Istanbul with 10/13, beating R Praggnanandhaa in the final round."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 28, 2026</span>
+                      <Link href="/v-pranav-world-rapid-chess-champion-2026" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (27 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>

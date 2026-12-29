@@ -12,8 +12,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date('2026-12-27'),
+      lastModified: new Date('2026-12-28'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/sourav-kothari-asian-billiards-grand-slam-2026`,
+      lastModified: new Date('2026-12-28'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/v-pranav-world-rapid-chess-champion-2026`,
+      lastModified: new Date('2026-12-28'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
