@@ -29,6 +29,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/india-basketball-league-ibl-3x3-captains-2027`,
+      lastModified: new Date('2026-12-29'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/tata-steel-chess-india-fide-circuit-2026-27`,
+      lastModified: new Date('2026-12-29'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/kirtisna-arya-first-indian-woman-uww-category-i-referee`,
       lastModified: new Date('2026-12-27'),
       changeFrequency: 'monthly',

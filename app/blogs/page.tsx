@@ -64,6 +64,38 @@ export default function BlogsPage() {
                   </div>
                 </div>
 
+                {/* Blog Card (29 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-29-1.webp" alt="Players competing in a fast-paced outdoor three-on- three basketball game on a half court" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"India Basketball League Names 12 Captains for New 3x3 Tournament Across Six Cities"}</h2>
+                    <p className={styles.cardExcerpt}>{"The India Basketball League has named 12 captains for its new IBL 3x3 tournament, set to visit six Indian cities from January 2027."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 29, 2026</span>
+                      <Link href="/india-basketball-league-ibl-3x3-captains-2027" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (29 December 2026) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2026-12-29-2.webp" alt="Two chess players studying a board during a crowded indoor rapid chess tournament" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Tata Steel Chess India Joins FIDE Circuit, Giving Kolkata Event a Bigger Global Stage"}</h2>
+                    <p className={styles.cardExcerpt}>{"Tata Steel Chess India joins the 2026–27 FIDE Circuit. The Kolkata rapid and blitz event runs from 7–10 January 2027, with points counting towards Candidates qualification."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: December 29, 2026</span>
+                      <Link href="/tata-steel-chess-india-fide-circuit-2026-27" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (27 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>
