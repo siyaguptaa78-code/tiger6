@@ -96,6 +96,38 @@ export default function BlogsPage() {
                   </div>
                 </div>
 
+                {/* Blog Card (1 January 2027) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2027-01-01-1.webp" alt="Female tennis player in a ready position on a blue hard court during a professional tournament" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Emma Raducanu Returns at United Cup After Seven-Month Injury Layoff"}</h2>
+                    <p className={styles.cardExcerpt}>{"Emma Raducanu returns for Great Britain at the United Cup after a seven-month injury break caused by a stress fracture in her lower right leg."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: January 1, 2027</span>
+                      <Link href="/emma-raducanu-united-cup-return-seven-month-injury-break" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Blog Card (1 January 2027) */}
+                <div className={styles.blogCard}>
+                  <div className={styles.cardImageWrapper}>
+                    <Image src="/banners/tiger365playid-com-2027-01-01-2.webp" alt="Generic cricket player recovering in a hospital chair with an eye dressing and cricket kit nearby" fill className={styles.cardImage} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" priority />
+                  </div>
+                  <div className={styles.cardContent}>
+                    <span className={styles.cardTag}>{"Sports News"}</span>
+                    <h2 className={styles.cardTitle}>{"Asa Tribe Opens Up on Emergency Christmas Eve Surgery That May Have Saved His Eyesight"}</h2>
+                    <p className={styles.cardExcerpt}>{"England batter Asa Tribe says emergency surgery on Christmas Eve may have saved sight in his right eye after a sinus infection worsened during the South Africa tour."}</p>
+                    <div className={styles.cardFooter}>
+                      <span className={styles.cardDate}>Published: January 1, 2027</span>
+                      <Link href="/asa-tribe-emergency-eye-surgery-christmas-eve" className={styles.readMoreBtn}>Show More →</Link>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Blog Card (27 December 2026) */}
                 <div className={styles.blogCard}>
                   <div className={styles.cardImageWrapper}>

@@ -41,6 +41,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/emma-raducanu-united-cup-return-seven-month-injury-break`,
+      lastModified: new Date('2027-01-01'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/asa-tribe-emergency-eye-surgery-christmas-eve`,
+      lastModified: new Date('2027-01-01'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/kirtisna-arya-first-indian-woman-uww-category-i-referee`,
       lastModified: new Date('2026-12-27'),
       changeFrequency: 'monthly',
